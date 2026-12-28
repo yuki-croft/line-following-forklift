@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="234" height="46" viewBox="0 0 234 46" role="img" aria-label="작동 영상과 구현 원리">
+  <rect width="234" height="46" rx="10" fill="#254db2"/>
+  <path d="M20 15v16l13-8z" fill="white"/>
+  <text x="131" y="29" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="16" font-weight="700">작동 영상과 구현 원리</text>
+</svg>
